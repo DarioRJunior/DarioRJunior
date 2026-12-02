@@ -159,13 +159,7 @@ Mais informações serão adicionadas conforme o projeto evoluir.
 
 <div align="center">
 
-<a href="https://github.com/DarioRJunior">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DarioRJunior&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarioRJunior&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-
-</a>
+![GitHub Stats](https://ghstats.dev/api/card?username=DarioRJunior)
 
 </div>
 
