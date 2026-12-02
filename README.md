@@ -159,7 +159,7 @@ Mais informações serão adicionadas conforme o projeto evoluir.
 
 <div align="center">
 
-![GitHub Stats](https://ghstats.dev/api/card?username=DarioRJunior)
+[![GitHub Streak](https://streak-stats.demolab.com?user=DarioRJunior&theme=tokyonight&locale=pt_BR&timezone=-3&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
 
 </div>
 
