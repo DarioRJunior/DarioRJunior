@@ -22,7 +22,7 @@
 
 Sou **Desenvolvedor Full Stack**, apaixonado por tecnologia e pela criação de soluções digitais. Trabalho no desenvolvimento de aplicações Web e Mobile, utilizando tecnologias modernas para construir sistemas funcionais, eficientes e escaláveis.
 
-Atualmente, atuo como desenvolvedor na **Resitrack**, participando do desenvolvimento, manutenção e evolução de aplicações, com foco no ecossistema **React, React Native e TypeScript**.
+Atualmente, atuo como desenvolvedor na **Resitrack**, participando do desenvolvimento, manutenção e evolução de aplicações, com foco no ecossistema **React, React Native, TypeScript e Java**.
 
 Também utilizo **Inteligência Artificial como parte do meu fluxo de desenvolvimento**, aplicando ferramentas de IA para apoiar a implementação de funcionalidades, análise de código, debugging, refatoração e resolução de problemas técnicos.
 
